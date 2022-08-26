@@ -4,7 +4,7 @@
 - [ID](#ID)
 - [Details](#Details)
 - [State](#State)
-- Party
+- [Party](#Party)
 - Timestamp
 - Images
 - Buttons
@@ -42,6 +42,11 @@ Its just the first text on the activity.
 Just as simple as the last one.
 Its just the second text on the activity.  
 ![image](https://user-images.githubusercontent.com/73693639/186967459-5351c213-c723-4c21-a81f-a88a898e43b6.png)
-
-
+### Party 
+There are two values here.  
+The amount of people in the party  
+The max size of the party  
+![party](https://user-images.githubusercontent.com/73693639/186975311-96c02299-75b5-439e-84e1-c7017e6e2503.png)  
+It looks the same on discord  
+![discord_party](https://user-images.githubusercontent.com/73693639/186976552-1e8df619-892b-4170-8d76-10007dc571f2.png)
 
