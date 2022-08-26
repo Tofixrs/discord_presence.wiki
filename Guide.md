@@ -5,7 +5,7 @@
 - [Details](#Details)
 - [State](#State)
 - [Party](#Party)
-- Timestamp
+- [Timestamp](#Timestamp)
 - Images
 - Buttons
 
@@ -49,4 +49,11 @@ The max size of the party
 ![party](https://user-images.githubusercontent.com/73693639/186975311-96c02299-75b5-439e-84e1-c7017e6e2503.png)  
 It looks the same on discord  
 ![discord_party](https://user-images.githubusercontent.com/73693639/186976552-1e8df619-892b-4170-8d76-10007dc571f2.png)
+### Timestamp
+This one is shown here  
+![image](https://user-images.githubusercontent.com/73693639/186978622-70c872f5-ed92-46c0-b9e4-183a66fbb3f2.png)  
+What else do i explain? The names in the app are self explanatory  
+
+
+
 
