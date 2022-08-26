@@ -7,7 +7,7 @@
 - [Party](#Party)
 - [Timestamp](#Timestamp)
 - [Images](#Images)
-- Buttons
+- [Buttons](#Buttons)
 
 ## ID
 Id is ID of an discord application.  
