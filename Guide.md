@@ -1,6 +1,6 @@
 # Welcome to the guide
 
-## Sections
+# Sections
 - [ID](#ID)
 - [Details](#Details)
 - [State](#State)
@@ -9,7 +9,7 @@
 - Images
 - Buttons
 
-### ID
+## ID
 Id is ID of an discord application.  
 Basically it just tell discord what app to take name and assets from.  
   
@@ -34,22 +34,22 @@ After that just simply copy the application id.
 And just like that we are done!  
 Now just simply paste the id into the ID field in the app.
 
-### Details
+## Details
 This one is much simpler then the id.  
 Its just the first text on the activity.  
 ![image](https://user-images.githubusercontent.com/73693639/186966888-059dd23e-304e-4c70-bcd3-f62bc9929bc2.png)
-### State
+## State
 Just as simple as the last one.
 Its just the second text on the activity.  
 ![image](https://user-images.githubusercontent.com/73693639/186967459-5351c213-c723-4c21-a81f-a88a898e43b6.png)
-### Party 
+## Party 
 There are two values here.  
 The amount of people in the party  
 The max size of the party  
 ![party](https://user-images.githubusercontent.com/73693639/186975311-96c02299-75b5-439e-84e1-c7017e6e2503.png)  
 It looks the same on discord  
 ![discord_party](https://user-images.githubusercontent.com/73693639/186976552-1e8df619-892b-4170-8d76-10007dc571f2.png)
-### Timestamp
+## Timestamp
 This one is shown here  
 ![image](https://user-images.githubusercontent.com/73693639/186978622-70c872f5-ed92-46c0-b9e4-183a66fbb3f2.png)  
 What else do i explain? The names in the app are self explanatory  
