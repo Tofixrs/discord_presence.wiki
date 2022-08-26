@@ -6,7 +6,7 @@
 - [State](#State)
 - [Party](#Party)
 - [Timestamp](#Timestamp)
-- Images
+- [Images](#Images)
 - Buttons
 
 ## ID
@@ -42,6 +42,7 @@ Its just the first text on the activity.
 Just as simple as the last one.
 Its just the second text on the activity.  
 ![image](https://user-images.githubusercontent.com/73693639/186967459-5351c213-c723-4c21-a81f-a88a898e43b6.png)
+
 ## Party 
 There are two values here.  
 The amount of people in the party  
@@ -49,11 +50,20 @@ The max size of the party
 ![party](https://user-images.githubusercontent.com/73693639/186975311-96c02299-75b5-439e-84e1-c7017e6e2503.png)  
 It looks the same on discord  
 ![discord_party](https://user-images.githubusercontent.com/73693639/186976552-1e8df619-892b-4170-8d76-10007dc571f2.png)
+
 ## Timestamp
 This one is shown here  
 ![image](https://user-images.githubusercontent.com/73693639/186978622-70c872f5-ed92-46c0-b9e4-183a66fbb3f2.png)  
 What else do i explain? The names in the app are self explanatory  
 
-
-
+## Images
+There are two inputs here:
+- Label
+- Key
+The label is the text thats shows up when u hover over the image.  
+![img](https://user-images.githubusercontent.com/73693639/186980626-50016e57-e607-487e-8484-a513e3e5e587.png)  
+  
+The key can be two things:
+- Url to an image that will render (recommended)
+- Key of an asset on discord developer portal (not gonna explain how to use it here)
 
