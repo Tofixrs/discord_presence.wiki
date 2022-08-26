@@ -67,3 +67,12 @@ The key can be two things:
 - Url to an image that will render (recommended)
 - Key of an asset on discord developer portal (not gonna explain how to use it here)
 
+## Buttons
+Just as in images there are two inputs here:
+- Label
+- URL
+  
+Label is the text that shows up on it  
+URL is the link that the button will open on click
+
+
