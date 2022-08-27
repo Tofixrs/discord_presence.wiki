@@ -1,4 +1,4 @@
 Welcome to the discord_presence wiki!
 
 Pages: 
-- (Guide)[/guide]
+- (Guide)[https://github.com/Tofix26/discord_presence/wiki/Guide]
